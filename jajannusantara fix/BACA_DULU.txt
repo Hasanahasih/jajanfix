@@ -1,0 +1,28 @@
+TOKO ONLINE JAJAN NUSANTARA — MARKETPLACE B2C, B2B & C2C
+========================================================
+INSTALASI XAMPP
+1. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
+2. Ekstrak folder jajannusantara ke C:\xampp\htdocs\
+3. Buat database db_jajannusantara di phpMyAdmin (opsional; installer dapat membuat otomatis).
+4. Jika database baru, import database\database_jajannusantara.sql.
+5. Buka http://localhost/jajannusantara/
+6. Bila memakai database versi lama, buka http://localhost/jajannusantara/install.php untuk menjalankan migrasi.
+
+FITUR UTAMA
+• B2C — pembelian eceran oleh konsumen.
+• B2B — akun bisnis untuk warung, reseller, dan katering; diskon grosir 15% dengan minimum transaksi Rp300.000.
+• C2C — pengguna mendaftar sebagai penjual individu/UMKM, menerbitkan produk sendiri, mengelola stok, melihat pesanan masuk, dan memproses pengiriman.
+• Admin — mengelola katalog toko utama, pesanan, pengguna, dan dashboard.
+• Keranjang, checkout multi-penjual, voucher, simulasi pembayaran, status pesanan, ulasan, dan pelacakan.
+
+AKUN DEMO
+Admin       : admin@jajan.id / admin123
+Pembeli B2C : pembeli@jajan.id / pembeli123
+Pembeli B2B : bisnis@jajan.id / bisnis123
+Akun C2C    : daftar akun baru, lalu pilih "Penjual individu / UMKM - C2C".
+
+CATATAN
+• Transaksi pembayaran masih berupa simulasi; tidak ada uang sungguhan yang diproses.
+• Ganti kata sandi demo sebelum aplikasi dipublikasikan.
+• Pengaturan koneksi database dan nama toko terdapat di config.php.
+• Foto produk tersimpan di folder uploads/.
